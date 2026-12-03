@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+/sponsorship/
+/PROPOSAL.md
+/PHASE2_TESTS.txt
+/PHASE3_TESTS.txt
+/PHASE4_TESTS.txt
