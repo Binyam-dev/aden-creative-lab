@@ -41,18 +41,18 @@ Select a template in the browser. The existing preview and export controls work 
 The boards are fixed relief designs, not detachable tiles or 3D architectural replicas. The facade is a stylized concept, not a surveyed heritage reconstruction. All examples are in `examples/phase2/`. Run `python -m unittest -v test_library` to check mesh topology, export structure and invalid input handling. 3MF includes two material bodies; physical filament mapping is slicer-dependent. No physical print or child-safety validation has been done. Do not give these prototypes to infants. The generator is deterministic, not an AI model.
 
 ## Phase 3 — v0.3 local AI design assistant
-Start Ollama on the **same host** as the studio, with its standard loopback API on port 11434. No cloud provider, API key or paid service is needed. The default model is `qwen2.5-coder:14b`; choose an already installed model that supports structured JSON output with `ADEN_OLLAMA_MODEL`.
+Start Ollama on the **same host** as the studio, with its standard loopback API on port 11434. No cloud provider, API key or paid service is needed. The default model is `qwen3.5:4b`; choose an already installed model that supports structured JSON output with `ADEN_OLLAMA_MODEL`.
 
 ```bash
 ollama list
 # In a separate terminal, if Ollama is not already running:
 ollama serve
 # In the project terminal (virtual environment activated):
-export ADEN_OLLAMA_MODEL=qwen2.5-coder:14b
+export ADEN_OLLAMA_MODEL=qwen3.5:4b
 python studio.py
 ```
 
-If the selected model is not installed, `ollama pull qwen2.5-coder:14b` downloads it (requires disk space and internet). On Windows/WSL, run the studio and Ollama in the same networking environment, or use WSL mirrored networking with the Windows Ollama loopback endpoint accessible. This version intentionally does not accept arbitrary remote API URLs.
+If the selected model is not installed, `ollama pull qwen3.5:4b` downloads it (requires disk space and internet). On Windows/WSL, run the studio and Ollama in the same networking environment, or use WSL mirrored networking with the Windows Ollama loopback endpoint accessible. This version intentionally does not accept arbitrary remote API URLs.
 
 Try `Create a bilingual house vocabulary board, navy and gold, 160 mm wide` or `የአማርኛ ፊደላት ሀ ለ ሐ መ ሠ ረ ለመማር ሰሌዳ አዘጋጅ`. The assistant selects one of six supported templates and returns editable model fields. Output is schema-validated, low-contrast palettes are replaced, and invalid model responses get one retry. Review the content, especially translations, before printing. Manual operation remains available if Ollama fails. The model does not generate arbitrary geometry or execute code.
 
@@ -63,3 +63,6 @@ Run `python -m unittest -v` for the 10 automated tests. `python browser_smoke.py
 ## Phase 4 public release candidate
 
 Open `docs/index.html` for the standalone six-sample portfolio and read `RELEASE.md` for architecture, limitations, release gates and free GitHub Pages setup. Manufacturer-specific drafts are in `sponsorship/`. Generate the public demo with `python build_public.py`. Local AI and custom geometry remain in the original local studio.
+
+### AI reliability
+The local adapter corrects bounded numeric dimensions and reports adjustments. If inference fails, a deterministic parser supports simple addition, alphabet, shapes, architecture, explicit bilingual pairs and explicit plaque text. Fallback is labeled and unsupported requests are rejected. Review every specification before export.
