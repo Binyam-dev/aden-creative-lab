@@ -22,3 +22,11 @@ No physical printer, actual slicer compatibility, or live Ollama inference has b
 
 ## Local release verification (2026-12-03)
 10 regression tests and local browser smoke test passed. Public demo passed six sample selections, twelve actual file downloads, rotation, zoom, reset and mobile width checks. Live Ollama models failed structured output validation; AI remains experimental. Private sponsorship drafts excluded from public source. No open-source license selected yet.
+
+## v0.5 — Fidel boards for the Snapmaker U1 (2026-12-09)
+- `fidel.py`: four-body Fidel boards (plate, letter, vowel mark, label), 3MF with parts assigned to toolheads 1–4, per-body STL.
+- Vowel-mark split measured across the whole Fidel: 79 of 198 vowel forms (`evidence/`).
+- `docs/index.html` is now the Fidel project page; the earlier two-colour library moved to `docs/demo.html`.
+- MIT License.
+- `test_fidel.py`: 7 new tests; 22 in total.
+Not yet: Snapmaker Orca slicing, physical print, learner testing.

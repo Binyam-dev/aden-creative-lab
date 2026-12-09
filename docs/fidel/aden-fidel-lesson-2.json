@@ -1,0 +1,342 @@
+{
+ "rows": [
+  "ሰ",
+  "ሸ",
+  "በ",
+  "ተ"
+ ],
+ "size_mm": [
+  226.0,
+  220.0
+ ],
+ "bodies": {
+  "plate": {
+   "triangles": 140,
+   "volume_mm3": 119294.27,
+   "bounds_mm": [
+    226.0,
+    220.0,
+    2.4
+   ],
+   "closed_edges": true,
+   "consistent_orientation": true,
+   "solid_pla_g": 147.9,
+   "area_under_nozzle_pct": 0.0
+  },
+  "letter": {
+   "triangles": 7668,
+   "volume_mm3": 9537.82,
+   "bounds_mm": [
+    198.726,
+    157.768,
+    1.6
+   ],
+   "closed_edges": true,
+   "consistent_orientation": true,
+   "solid_pla_g": 11.8,
+   "area_under_nozzle_pct": 0.03
+  },
+  "vowel": {
+   "triangles": 8112,
+   "volume_mm3": 1195.6,
+   "bounds_mm": [
+    191.6,
+    149.708,
+    1.6
+   ],
+   "closed_edges": true,
+   "consistent_orientation": true,
+   "solid_pla_g": 1.5,
+   "area_under_nozzle_pct": 0.08
+  },
+  "label": {
+   "triangles": 15456,
+   "volume_mm3": 1139.23,
+   "bounds_mm": [
+    210.0,
+    197.515,
+    1.0
+   ],
+   "closed_edges": true,
+   "consistent_orientation": true,
+   "solid_pla_g": 1.4,
+   "area_under_nozzle_pct": 0.29
+  }
+ },
+ "clean_marks": 12,
+ "vowel_forms": 24,
+ "cells": [
+  {
+   "char": "ሰ",
+   "order": 1,
+   "clean": false,
+   "reason": "base form",
+   "mark_share": 0.0,
+   "base_changed": 0.0
+  },
+  {
+   "char": "ሱ",
+   "order": 2,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.121,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ሲ",
+   "order": 3,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.121,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ሳ",
+   "order": 4,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.0,
+   "base_changed": 0.16,
+   "pieces": 0,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ሴ",
+   "order": 5,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.21,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ስ",
+   "order": 6,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.037,
+   "base_changed": 0.033,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ሶ",
+   "order": 7,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.0,
+   "base_changed": 0.16,
+   "pieces": 0,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ሸ",
+   "order": 1,
+   "clean": false,
+   "reason": "base form",
+   "mark_share": 0.0,
+   "base_changed": 0.0
+  },
+  {
+   "char": "ሹ",
+   "order": 2,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.096,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ሺ",
+   "order": 3,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.099,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ሻ",
+   "order": 4,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.0,
+   "base_changed": 0.121,
+   "pieces": 0,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ሼ",
+   "order": 5,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.167,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ሽ",
+   "order": 6,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.013,
+   "base_changed": 0.013,
+   "pieces": 2,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ሾ",
+   "order": 7,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.0,
+   "base_changed": 0.121,
+   "pieces": 0,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "በ",
+   "order": 1,
+   "clean": false,
+   "reason": "base form",
+   "mark_share": 0.0,
+   "base_changed": 0.0
+  },
+  {
+   "char": "ቡ",
+   "order": 2,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.113,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ቢ",
+   "order": 3,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.11,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ባ",
+   "order": 4,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.0,
+   "base_changed": 0.153,
+   "pieces": 0,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ቤ",
+   "order": 5,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.2,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ብ",
+   "order": 6,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.436,
+   "base_changed": 0.379,
+   "pieces": 3,
+   "shift_mm": 1.0
+  },
+  {
+   "char": "ቦ",
+   "order": 7,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.0,
+   "base_changed": 0.153,
+   "pieces": 0,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ተ",
+   "order": 1,
+   "clean": false,
+   "reason": "base form",
+   "mark_share": 0.0,
+   "base_changed": 0.0
+  },
+  {
+   "char": "ቱ",
+   "order": 2,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.152,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ቲ",
+   "order": 3,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.148,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ታ",
+   "order": 4,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.165,
+   "base_changed": 0.042,
+   "pieces": 1,
+   "shift_mm": 1.0
+  },
+  {
+   "char": "ቴ",
+   "order": 5,
+   "clean": true,
+   "reason": "added mark",
+   "mark_share": 0.257,
+   "base_changed": 0.0,
+   "pieces": 1,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ት",
+   "order": 6,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.343,
+   "base_changed": 0.241,
+   "pieces": 3,
+   "shift_mm": 0.0
+  },
+  {
+   "char": "ቶ",
+   "order": 7,
+   "clean": false,
+   "reason": "letter reshaped",
+   "mark_share": 0.373,
+   "base_changed": 0.219,
+   "pieces": 3,
+   "shift_mm": 0.0
+  }
+ ]
+}

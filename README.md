@@ -1,5 +1,14 @@
 # Aden Creative Lab — Educational Model Studio
 
+## New in v0.5: four-toolhead Fidel boards for the Snapmaker U1
+`fidel.py` builds learning boards for the Ge'ez script (Fidel). Each board prints as four bodies, one per U1 toolhead: plate, consonant, vowel mark, and Latin label. Where a vowel form adds a mark to the base letter, the mark is split out and printed in its own colour; where the form reshapes the letter, the cell shows a 1–7 dot order key instead. Across all 33 basic rows, 79 of 198 vowel forms split cleanly. Method, data and limits: `docs/FIDEL_METHOD.md`. Sponsored-printer test plan: `docs/U1_TEST_PLAN.md`.
+
+```sh
+python -c "import fidel; fidel.export(['ሀ','ለ','ሐ','መ'], 'out', 'my-board')"
+python -m unittest -v
+```
+Sample files: `docs/fidel/`. No slicer run or physical print yet.
+
 Local proof of concept for bilingual educational relief plaques, using genuine font outlines, parametric dimensions, contrasting material colors, and printable geometry. Proposed project for Aden Community Ventures LLC. No AI model integration yet: generation is deterministic.
 
 ## Run on Windows or Ubuntu
@@ -24,7 +33,7 @@ Three examples in `examples/` were generated from the engine and tested with tri
 4. Test on actual hardware, measure dimensional accuracy and publish case study after agreeing on terms.
 5. Conduct appropriate safety evaluation before any child use or distribution.
 
-Source is provided for review; choose a license before public release. Dependencies have their own licenses.
+Released under the MIT License (see LICENSE). Dependencies have their own licenses.
 
 ## Phase 2 — v0.2 educational model library
 Select a template in the browser. The existing preview and export controls work across the six relief-board templates. Suggested dimensions are loaded automatically.

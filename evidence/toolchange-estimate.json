@@ -1,0 +1,17 @@
+{
+ "layer_height_mm": 0.2,
+ "plate_layers_T1_only": 12,
+ "relief_layers": 8,
+ "tools_per_relief_layer": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  2,
+  2,
+  2
+ ],
+ "toolchanges_best_case": 14,
+ "note": "Estimate from geometry before slicing; the slicer decides the real order and count."
+}
